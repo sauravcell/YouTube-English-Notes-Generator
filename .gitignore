@@ -1,0 +1,41 @@
+venv
+.cache
+
+# API Keys and secrets
+.env
+config.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Downloads
+downloads/*.mp3
+downloads/*.webm
+downloads/*.m4a
+downloads/*.wav
+
+# Cache
+.cache/
+*.cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+
