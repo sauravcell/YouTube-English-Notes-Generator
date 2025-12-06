@@ -2,6 +2,10 @@
 
 A Python application that downloads YouTube videos, transcribes them, summarizes into study notes, and exports to multiple formats.
 
+## 📖 First Time Setup?
+
+**New to this project?** Start here: **[INSTALLATION.md](../INSTALLATION.md)** - Complete step-by-step installation guide for developers.
+
 ## 🎯 Features
 
 - ✅ **Download YouTube Audio** - Downloads audio from any YouTube video
@@ -20,22 +24,32 @@ A Python application that downloads YouTube videos, transcribes them, summarizes
 
 ## 🚀 Quick Start
 
+> ⚠️ **First time?** Make sure you've completed the [installation guide](../INSTALLATION.md) first!
+
 ### 1. Activate Virtual Environment
 
 ```powershell
-cd D:\AI_ML\gemini_env
+# Windows PowerShell
 .\venv\Scripts\Activate.ps1
+cd project
+```
+
+```bash
+# macOS/Linux
+source venv/bin/activate
 cd project
 ```
 
 ### 2. Set Gemini API Key
 
+See [SETUP_API_KEY.md](SETUP_API_KEY.md) for detailed instructions, or use one of these quick methods:
+
 ```powershell
-# Option 1: Environment variable
+# Option 1: Environment variable (Windows PowerShell)
 $env:GEMINI_API_KEY="your_api_key_here"
 
-# Option 2: Edit config.py
-# Open config.py and set: GEMINI_API_KEY = "your_api_key_here"
+# Option 2: Create .env file in project folder
+echo "GEMINI_API_KEY=your_api_key_here" > .env
 ```
 
 ### 3. Run the Application
@@ -159,12 +173,19 @@ All files are saved in the `downloads/` folder.
 
 ## 📚 Dependencies
 
+All dependencies are listed in `requirements.txt`. Install with:
+```bash
+pip install -r requirements.txt
+```
+
 Main packages:
 - `yt-dlp` - YouTube downloading
 - `openai-whisper` - Audio transcription
 - `google-generativeai` - AI summarization
 - `torch` - Deep learning (with CUDA for GPU)
 - `reportlab` / `fpdf` - PDF generation
+
+See [INSTALLATION.md](../INSTALLATION.md) for complete setup instructions.
 
 ## 🔐 Security Notes
 

@@ -1,0 +1,25 @@
+# YouTube → English Notes Generator - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# YouTube downloading
+yt-dlp>=2025.11.12
+
+# Audio transcription (Whisper AI)
+openai-whisper>=20250625
+torch>=2.6.0
+torchaudio>=2.6.0
+
+# AI Summarization (Google Gemini)
+google-generativeai>=0.8.5
+
+# PDF generation
+fpdf>=1.7.2
+reportlab>=4.4.5
+
+# Utilities
+tqdm>=4.67.1
+numpy>=2.3.5
+
+# Note: FFmpeg must be installed separately as a system dependency
+# See INSTALLATION.md for FFmpeg setup instructions
+
